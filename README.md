@@ -13,16 +13,19 @@
 
 ## 👨‍💻 关于我 / About Me
 
-我是一名长期从事 **IT / 企业信息化** 工作的开发者，也是一名正在不断探索 **AI 辅助开发与产品落地** 的独立开发者。
+理科出身的程序猿，前交易平台攻城狮，现任未上市公司 AI 攻城狮，爱看脱口秀。
 
-推特：https://x.com/yedabinbinah  欢迎点赞订阅
+> **最夯的事：4000 元买入 8 个 BTC。** 🚀
 
-过去主要关注 **企业信息化、ERP、数字化管理和业务系统建设**；现在越来越喜欢直接使用 **AI + 编程**，把生活和工作中的真实需求快速做成可以使用的小产品与实用工具。
+- 🌐 官网：[szb123.com](https://szb123.com)
+- 🐦 推特：[@yedabinbinah](https://x.com/yedabinbinah)
 
-> **想到一个问题，就试着把它做成一个工具。**  
-> *Turn real-world problems into practical products with AI and code.*
+**想到一个问题，就试着把它做成一个工具。**  
+*Turn real-world problems into practical products with AI and code.*
 
-I have a solid background in enterprise IT, ERP systems, and business digital transformation. As an independent developer and AI builder, I love using AI-assisted coding to rapidly turn everyday problems into practical, reliable, and continuously iterating software.
+以前在交易平台写代码，后来在企业里做信息化与 ERP，现在专职把 **AI + 编程** 用在真实需求上，把想法快速做成可以使用的小产品与实用工具。
+
+I've built trading platforms and enterprise IT systems; now I focus on AI-assisted development, turning everyday problems into practical, reliable, and continuously iterating software.
 
 ---
 
