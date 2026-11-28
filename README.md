@@ -38,15 +38,6 @@
 | :--- | :--- | :--- |
 | **[dingjia（盯价）](https://github.com/DaBinBinah/dingjia)** | 面向中国 A 股投资者的个人投资监控工具：「你定价格，我来盯」 | JavaScript |
 
-### 🧪 测试 / 其他
-
-| 项目 | 简介 | 技术 |
-| :--- | :--- | :--- |
-| **[abasthan-vless-test](https://github.com/DaBinBinah/abasthan-vless-test)** | Abasthan 免费名额上的静态页 + VLESS WebSocket 测试节点（纯 Node.js Web Service） | JavaScript |
-| **[public-test](https://github.com/DaBinBinah/public-test)** | 静态公开测试网站 | HTML |
-| **[TrendRadar](https://github.com/DaBinBinah/TrendRadar)** | 占位仓库 | — |
-| **[DaBinBinah](https://github.com/DaBinBinah/DaBinBinah)** | GitHub 个人主页（本仓库） | — |
-
 <div align="center">
 
 <img src="./assets/divider.svg" width="100%" alt="Color divider" />
