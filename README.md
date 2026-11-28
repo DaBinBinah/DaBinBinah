@@ -13,25 +13,6 @@
 - 🌐 官网：[szb123.com](https://szb123.com)
 - 🐦 推特：[@yedabinbinah](https://x.com/yedabinbinah)
 
-## 🏅 徽章
-
-<div align="center">
-
-[![Achievement: Starstruck](https://github.githubassets.com/assets/starstruck-default-b6610abad518.png)](https://github.com/DaBinBinah?tab=achievements)<br/>
-**🏆 Starstruck** · 仓库获得大量 Star
-
-[![Author](https://img.shields.io/badge/Author-DaBinBinah-e85d3f?style=flat-square&logo=github&logoColor=white)](https://github.com/DaBinBinah)
-[![Public repositories](https://img.shields.io/badge/dynamic/json?style=flat-square&logo=github&label=Repositories&color=2f81f7&query=%24.public_repos&url=https%3A%2F%2Fapi.github.com%2Fusers%2FDaBinBinah)](https://github.com/DaBinBinah?tab=repositories)
-[![Followers](https://img.shields.io/github/followers/DaBinBinah?style=flat-square&logo=github&label=Followers&color=1f883d)](https://github.com/DaBinBinah?tab=followers)
-[![Stars](https://img.shields.io/github/stars/DaBinBinah?style=flat-square&logo=github&affiliations=OWNER&label=Stars&color=bf8700)](https://github.com/DaBinBinah?tab=repositories)
-[![npm Downloads](https://img.shields.io/npm/dt/opencode-cloudbase-bridge?style=flat-square&logo=npm&label=npm%20Downloads&color=cb3837)](https://www.npmjs.com/package/opencode-cloudbase-bridge)
-[![Profile views](https://komarev.com/ghpvc/?username=DaBinBinah&label=Profile+Views&color=8250df&style=flat-square)](https://github.com/DaBinBinah)
-
-[![Website](https://img.shields.io/badge/官网-szb123.com-e85d3f?style=flat-square&logo=googlechrome&logoColor=white)](https://szb123.com)
-[![X / Twitter](https://img.shields.io/badge/推特-@yedabinbinah-1DA1F2?style=flat-square&logo=x&logoColor=white)](https://x.com/yedabinbinah)
-
-</div>
-
 ## 🗺️ GitHub 开源项目
 
 ### 🌉 AI 桥接 / 反向代理
