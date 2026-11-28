@@ -8,7 +8,7 @@
 
 理科出身的程序猿，前交易平台攻城狮，现任未上市公司 AI 攻城狮，爱看脱口秀。
 
-> **最夯的事：4000 元买入 8 个 BTC。** 🚀
+> **最夯的事：4000 元买入 8 个 BTC。**
 
 - 🌐 官网：[szb123.com](https://szb123.com)
 - 🐦 推特：[@yedabinbinah](https://x.com/yedabinbinah)
