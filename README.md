@@ -27,6 +27,7 @@
 
 | 项目 | 简介 | 技术 |
 | :--- | :--- | :--- |
+| **[dia-bridge](https://github.com/DaBinBinah/dia-bridge)** | 把 Dia 内置的 Claude 模型直接接进 Magpie，不用开 Dia 客户端；支持 Cherry Studio、DSH、Claude Code 等 | JavaScript |
 | **[google-ai-pro-2year](https://github.com/DaBinBinah/google-ai-pro-2year)** | 通过 Chrome 插件免费领取 2 年 Google One 与 2 年 Gemini AI Pro | JavaScript |
 | **[free-LLM](https://github.com/DaBinBinah/free-LLM)** | 中国的免费大模型汇总 —— 一代人有一代人要领的鸡蛋 🥚 | Docs |
 | **[Muse-app](https://github.com/DaBinBinah/Muse-app)** | 用 Muse.ai 云端服务器跑微信：AI 帮你读工作群、做日报、找重点、提待办、给回复建议 | Shell |
