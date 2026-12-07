@@ -19,6 +19,7 @@
 
 | 项目 | 简介 | 技术 |
 | :--- | :--- | :--- |
+| **[dia-bridge](https://github.com/DaBinBinah/dia-bridge)** | 把 Dia 内置的 Claude 模型直接接进 Magpie，不用开 Dia 客户端；支持 Cherry Studio、DSH、Claude Code 等 | JavaScript |
 | **[cloudbase-bridge](https://github.com/DaBinBinah/cloudbase-bridge)** | 把腾讯云开发「小程序成长计划」的免费 AI 额度接入 Magpie / OpenCode，当作普通 OpenAI 兼容供应商使用。已上架 npm：`opencode-cloudbase-bridge` | JavaScript · CloudBase |
 | **[magpie-AWS-Quick-bridge](https://github.com/DaBinBinah/magpie-AWS-Quick-bridge)** | Amazon Quick / QuickWork 桥接：同时支持 Magpie 和 CC Switch，让 Claude Code、Codex、OpenCode 用上你的 Amazon Quick 账号 | JavaScript · AWS |
 | **[muse-bridge](https://github.com/DaBinBinah/muse-bridge)** | 面向 CC Switch 与 Codex CLI 的 Muse AI 开源 API 反向代理工具 | Python |
@@ -27,7 +28,6 @@
 
 | 项目 | 简介 | 技术 |
 | :--- | :--- | :--- |
-| **[dia-bridge](https://github.com/DaBinBinah/dia-bridge)** | 把 Dia 内置的 Claude 模型直接接进 Magpie，不用开 Dia 客户端；支持 Cherry Studio、DSH、Claude Code 等 | JavaScript |
 | **[google-ai-pro-2year](https://github.com/DaBinBinah/google-ai-pro-2year)** | 通过 Chrome 插件免费领取 2 年 Google One 与 2 年 Gemini AI Pro | JavaScript |
 | **[free-LLM](https://github.com/DaBinBinah/free-LLM)** | 中国的免费大模型汇总 —— 一代人有一代人要领的鸡蛋 🥚 | Docs |
 | **[Muse-app](https://github.com/DaBinBinah/Muse-app)** | 用 Muse.ai 云端服务器跑微信：AI 帮你读工作群、做日报、找重点、提待办、给回复建议 | Shell |
