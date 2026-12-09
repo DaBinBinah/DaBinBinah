@@ -19,6 +19,7 @@
 
 | 项目 | 简介 | 技术 |
 | :--- | :--- | :--- |
+| **[Musicbuddy-bridge](https://github.com/DaBinBinah/Musicbuddy-bridge)** | 腾讯音乐 MusicBuddy 接入 Magpie / OpenCode 的供应商插件：微信扫码 / 浏览器 / Token 三种登录，聊天 + 歌词共 10 个模型（含语音合成），积分用量卡片与每日登录奖励 | JavaScript |
 | **[chatgpt-dot-bridge](https://github.com/DaBinBinah/chatgpt-dot-bridge)** | ChatGPT dot / Codex Cloud 桥接进 Magpie 的供应商插件：OpenAI Responses / Chat Completions / Anthropic Messages 三协议 + 本地网关 | JavaScript |
 | **[dia-bridge](https://github.com/DaBinBinah/dia-bridge)** | 把 Dia 内置的 Claude 模型直接接进 Magpie，不用开 Dia 客户端；支持 Cherry Studio、DSH、Claude Code 等 | JavaScript |
 | **[cloudbase-bridge](https://github.com/DaBinBinah/cloudbase-bridge)** | 把腾讯云开发「小程序成长计划」的免费 AI 额度接入 Magpie / OpenCode，当作普通 OpenAI 兼容供应商使用。已上架 npm：`opencode-cloudbase-bridge` | JavaScript · CloudBase |
