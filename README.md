@@ -19,6 +19,7 @@
 
 | 项目 | 简介 | 技术 |
 | :--- | :--- | :--- |
+| **[chatgpt-dot-bridge](https://github.com/DaBinBinah/chatgpt-dot-bridge)** | ChatGPT dot / Codex Cloud 桥接进 Magpie 的供应商插件：OpenAI Responses / Chat Completions / Anthropic Messages 三协议 + 本地网关 | JavaScript |
 | **[dia-bridge](https://github.com/DaBinBinah/dia-bridge)** | 把 Dia 内置的 Claude 模型直接接进 Magpie，不用开 Dia 客户端；支持 Cherry Studio、DSH、Claude Code 等 | JavaScript |
 | **[cloudbase-bridge](https://github.com/DaBinBinah/cloudbase-bridge)** | 把腾讯云开发「小程序成长计划」的免费 AI 额度接入 Magpie / OpenCode，当作普通 OpenAI 兼容供应商使用。已上架 npm：`opencode-cloudbase-bridge` | JavaScript · CloudBase |
 | **[magpie-AWS-Quick-bridge](https://github.com/DaBinBinah/magpie-AWS-Quick-bridge)** | Amazon Quick / QuickWork 桥接：同时支持 Magpie 和 CC Switch，让 Claude Code、Codex、OpenCode 用上你的 Amazon Quick 账号 | JavaScript · AWS |
