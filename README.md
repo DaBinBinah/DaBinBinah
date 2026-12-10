@@ -19,6 +19,9 @@
 
 | 项目 | 简介 | 技术 |
 | :--- | :--- | :--- |
+| **[croli-bridge](https://github.com/DaBinBinah/croli-bridge)** | 鳄鱼头 Croli AI 反代进 Magpie 的插件：不用装客户端，macOS / Windows / Linux 三端可用，每日自动签到领积分，流式 / 工具调用都支持，也能脱离 Magpie 单独用 | JavaScript |
+| **[baidu-comate-bridge](https://github.com/DaBinBinah/baidu-comate-bridge)** | 百度文心快码 Comate 接入 Magpie / OpenCode 的插件：官网一键授权等 4 种登录，自动拉取 DeepSeek V4 / Kimi K3 / GLM-5 等模型目录，自带独立 OpenAI 兼容本地代理 | JavaScript |
+| **[xiaohuanxiong-bridge](https://github.com/DaBinBinah/xiaohuanxiong-bridge)** | 商汤小浣熊接入 Magpie / OpenCode 的供应商插件：浏览器 OAuth 自动回调 / 本机登录态复用 / 手动贴 Token 三种登录，思考档位映射与积分卡片，自带零依赖 OpenAI 兼容本地代理 | JavaScript |
 | **[DuMate-bridge](https://github.com/DaBinBinah/DuMate-bridge)** | 百度搭子 DuMate 企业版接入 Magpie 的供应商插件：OpenAI Chat Completions 与 DuMate Agent API 双向转换，支持函数工具调用、图片输入与模型自动发现 | JavaScript |
 | **[Musicbuddy-bridge](https://github.com/DaBinBinah/Musicbuddy-bridge)** | 腾讯音乐 MusicBuddy 接入 Magpie / OpenCode 的供应商插件：微信扫码 / 浏览器 / Token 三种登录，聊天 + 歌词共 10 个模型（含语音合成），积分用量卡片与每日登录奖励 | JavaScript |
 | **[chatgpt-dot-bridge](https://github.com/DaBinBinah/chatgpt-dot-bridge)** | ChatGPT dot / Codex Cloud 桥接进 Magpie 的供应商插件：OpenAI Responses / Chat Completions / Anthropic Messages 三协议 + 本地网关 | JavaScript |
