@@ -34,6 +34,7 @@
 
 | 项目 | 简介 | 技术 |
 | :--- | :--- | :--- |
+| **[moss-phone](https://github.com/DaBinBinah/moss-phone)** | 给 AI 打电话：MOSS-Live 实时语音网页电话，克隆音色 + 自定义人设 + 隐私开关，随时插话打断 | JavaScript · Node |
 | **[google-ai-pro-2year](https://github.com/DaBinBinah/google-ai-pro-2year)** | 通过 Chrome 插件免费领取 2 年 Google One 与 2 年 Gemini AI Pro | JavaScript |
 | **[free-LLM](https://github.com/DaBinBinah/free-LLM)** | 中国的免费大模型汇总 —— 一代人有一代人要领的鸡蛋 🥚 | Docs |
 | **[Muse-app](https://github.com/DaBinBinah/Muse-app)** | 用 Muse.ai 云端服务器跑微信：AI 帮你读工作群、做日报、找重点、提待办、给回复建议 | Shell |
