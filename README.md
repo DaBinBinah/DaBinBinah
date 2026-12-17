@@ -23,7 +23,6 @@
 | **[bohrium-bridge](https://github.com/DaBinBinah/bohrium-bridge)** | 玻尔科学空间模型网关接入 Magpie / OpenCode 的插件：动态模型目录、光子余额查询与每日任务 | JavaScript |
 | **[Copilot-MCP-bridge](https://github.com/DaBinBinah/Copilot-MCP-bridge)** | Microsoft 365 Copilot 网页版经 Chromium CDP 桥接成 OpenAI / Anthropic API 的 Magpie 插件，附 Coding Tools MCP 工作区与 Cloudflare Tunnel 控制台 | JavaScript · CDP · MCP |
 | **[gemini-mcp-bridge](https://github.com/DaBinBinah/gemini-mcp-bridge)** | Antigravity 额度用完了？经 Magpie 切到 Gemini App 网页版，用网页端额度继续在 Antigravity 里写代码 | JavaScript · CDP · MCP |
-| **[gemini-web-bridge](https://github.com/DaBinBinah/gemini-web-bridge)** | Gemini 网页版（沙箱 MCP + Chromium CDP）桥接成 OpenAI / Anthropic API 的 Magpie 插件，带原生侧边栏控制台 | JavaScript · CDP |
 | **[croli-bridge](https://github.com/DaBinBinah/croli-bridge)** | 鳄鱼头 Croli AI 反代进 Magpie 的插件：不用装客户端，macOS / Windows / Linux 三端可用，每日自动签到领积分，流式 / 工具调用都支持，也能脱离 Magpie 单独用 | JavaScript |
 | **[baidu-comate-bridge](https://github.com/DaBinBinah/baidu-comate-bridge)** | 百度文心快码 Comate 接入 Magpie / OpenCode 的插件：官网一键授权等 4 种登录，自动拉取 DeepSeek V4 / Kimi K3 / GLM-5 等模型目录，自带独立 OpenAI 兼容本地代理 | JavaScript |
 | **[xiaohuanxiong-bridge](https://github.com/DaBinBinah/xiaohuanxiong-bridge)** | 商汤小浣熊接入 Magpie / OpenCode 的供应商插件：浏览器 OAuth 自动回调 / 本机登录态复用 / 手动贴 Token 三种登录，思考档位映射与积分卡片，自带零依赖 OpenAI 兼容本地代理 | JavaScript |
