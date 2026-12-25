@@ -38,6 +38,7 @@
 
 | 项目 | 简介 | 技术 |
 | :--- | :--- | :--- |
+| **[three-cobblers（三个臭皮匠）](https://github.com/DaBinBinah/three-cobblers)** | 贵的 AI 当老板，便宜的 AI 当员工：老板拆任务、验收、退回返工，员工动手干活，你来拍板；每个项目开工时自己指定谁当老板、谁干活 | JavaScript · MCP |
 | **[moss-phone](https://github.com/DaBinBinah/moss-phone)** | 给 AI 打电话：MOSS-Live 实时语音网页电话，克隆音色 + 自定义人设 + 隐私开关，随时插话打断 | JavaScript · Node |
 | **[google-ai-pro-2year](https://github.com/DaBinBinah/google-ai-pro-2year)** | 通过 Chrome 插件免费领取 2 年 Google One 与 2 年 Gemini AI Pro | JavaScript |
 | **[free-LLM](https://github.com/DaBinBinah/free-LLM)** | 中国的免费大模型汇总 —— 一代人有一代人要领的鸡蛋 🥚 | Docs |
