@@ -19,6 +19,7 @@
 
 | 项目 | 简介 | 技术 |
 | :--- | :--- | :--- |
+| **[freecode-bridge](https://github.com/DaBinBinah/freecode-bridge)** | freecode 接入 Magpie / OpenCode 的供应商插件：用自己的账号免费用 DeepSeek 4.1 Flash、Muse Ember、Gemini Helium，设备码 / 浏览器两种登录，支持流式、思考与工具调用 | JavaScript |
 | **[sakana-bridge](https://github.com/DaBinBinah/sakana-bridge)** | Sakana AI（Fugu Max & Namazu）接入 Magpie 的 OpenAI 兼容供应商插件：流式、推理与工具调用桥接，自带独立本地代理 | JavaScript |
 | **[bohrium-bridge](https://github.com/DaBinBinah/bohrium-bridge)** | 玻尔科学空间模型网关接入 Magpie / OpenCode 的插件：动态模型目录、光子余额查询与每日任务 | JavaScript |
 | **[Copilot-MCP-bridge](https://github.com/DaBinBinah/Copilot-MCP-bridge)** | Microsoft 365 Copilot 网页版经 Chromium CDP 桥接成 OpenAI / Anthropic API 的 Magpie 插件，附 Coding Tools MCP 工作区与 Cloudflare Tunnel 控制台 | JavaScript · CDP · MCP |
