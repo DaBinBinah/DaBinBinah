@@ -19,6 +19,7 @@
 
 | 项目 | 简介 | 技术 |
 | :--- | :--- | :--- |
+| **[bigbridge（大桥）](https://github.com/DaBinBinah/bigbridge)** | 免费 AI 额度，大桥全接上：轻量桌面软件，把各个平台的 Key 粘贴进来就能用，别的软件只填一个本地地址，哪把 Key 限流或用完就自动换下一把 | Rust · Tauri · React |
 | **[freecode-bridge](https://github.com/DaBinBinah/freecode-bridge)** | freecode 接入 Magpie / OpenCode 的供应商插件：用自己的账号免费用 DeepSeek 4.1 Flash、Muse Ember、Gemini Helium，设备码 / 浏览器两种登录，支持流式、思考与工具调用 | JavaScript |
 | **[sakana-bridge](https://github.com/DaBinBinah/sakana-bridge)** | Sakana AI（Fugu Max & Namazu）接入 Magpie 的 OpenAI 兼容供应商插件：流式、推理与工具调用桥接，自带独立本地代理 | JavaScript |
 | **[bohrium-bridge](https://github.com/DaBinBinah/bohrium-bridge)** | 玻尔科学空间模型网关接入 Magpie / OpenCode 的插件：动态模型目录、光子余额查询与每日任务 | JavaScript |
